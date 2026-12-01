@@ -1,0 +1,599 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>¢¥ph€r | Web Developer</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #080b12;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        /* NAVIGATION */
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 7%;
+            background: #0c111b;
+            border-bottom: 1px solid #1b2938;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            color: #00f5ff;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .navbar a {
+            color: #b9c4d2;
+            text-decoration: none;
+            margin-left: 13px;
+            font-size: 13px;
+        }
+
+        .navbar a:hover {
+            color: #00f5ff;
+        }
+
+        /* HERO SECTION */
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px 70px;
+        }
+
+        .tag {
+            color: #00f5ff;
+            font-size: 12px;
+            letter-spacing: 3px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            line-height: 1.2;
+            margin: 25px 0;
+        }
+
+        .hero h1 span {
+            color: #00f5ff;
+        }
+
+        .hero p {
+            color: #aab4c5;
+            max-width: 550px;
+            margin: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 13px 25px;
+            background: #00f5ff;
+            color: #080b12;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 6px;
+        }
+
+        .btn:hover {
+            background: #ffffff;
+        }
+
+        /* TERMINAL */
+
+        .terminal {
+            background: #111827;
+            border: 1px solid #26374b;
+            border-radius: 10px;
+            padding: 20px;
+            max-width: 420px;
+            margin: 40px auto 0;
+            text-align: left;
+            color: #00f5ff;
+            font-family: monospace;
+            font-size: 13px;
+            line-height: 2;
+        }
+
+        /* SECTIONS */
+
+        section {
+            padding: 70px 20px;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #00f5ff;
+            font-size: 28px;
+            margin-bottom: 25px;
+        }
+
+        .card {
+            background: #111827;
+            border: 1px solid #26374b;
+            border-radius: 10px;
+            padding: 28px;
+            max-width: 550px;
+            margin: 20px auto;
+        }
+
+        .card p {
+            color: #aab4c5;
+            margin: 10px 0;
+        }
+
+        /* SKILLS */
+
+        .skills {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill {
+            background: #172436;
+            border: 1px solid #00f5ff;
+            color: #00f5ff;
+            padding: 10px 18px;
+            border-radius: 6px;
+        }
+
+        /* CONTACT */
+
+        .whatsapp {
+            display: inline-block;
+            background: #25D366;
+            color: #ffffff;
+            padding: 13px 22px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            text-align: center;
+            padding: 30px 15px;
+            color: #778899;
+            border-top: 1px solid #1b2938;
+            font-size: 13px;
+        }
+
+        /* MOBILE RESPONSIVENESS */
+
+        @media (max-width: 500px) {
+            .navbar {
+                padding: 16px 10px;
+                flex-wrap: wrap;
+                gap: 12px;
+            }
+
+            .navbar a {
+                margin-left: 5px;
+                font-size: 11px;
+            }
+
+            .hero {
+                padding-top: 75px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            section h2 {
+                font-size: 24px;
+            }
+          
+/* HOMEPAGE ANIMATION */
+
+.hero {
+    animation: fadeUp 1s ease forwards;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* GLOWING BRAND */
+
+.logo {
+    text-shadow: 0 0 12px #00f5ff;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 5px #00f5ff;
+    }
+
+    to {
+        text-shadow: 0 0 20px #00f5ff;
+    }
+}
+
+/* FLOATING TERMINAL */
+
+.terminal {
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+/* BLINKING TERMINAL CURSOR */
+
+.terminal::after {
+    content: "▋";
+    animation: blink 0.8s infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
+
+/* CARD HOVER EFFECT */
+
+.card {
+    transition: transform 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #00f5ff;
+}
+
+/* BUTTON EFFECT */
+
+.btn, .whatsapp {
+    transition: 0.3s ease;
+}
+
+.btn:hover, .whatsapp:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 18px #00f5ff;
+}
+
+/* PROJECT SHOWCASE */
+
+.project-card {
+    background: #111827;
+    border: 1px solid #26374b;
+    border-radius: 12px;
+    padding: 25px;
+    margin: 22px auto;
+    max-width: 550px;
+    text-align: left;
+    transition: 0.3s ease;
+}
+
+.project-card:hover {
+    border-color: #00f5ff;
+    transform: translateY(-6px);
+}
+
+.project-number {
+    color: #00f5ff;
+    font-family: monospace;
+    font-size: 13px;
+}
+
+.project-card h3 {
+    margin: 12px 0;
+    font-size: 21px;
+}
+
+.project-card p {
+    color: #aab4c5;
+    margin-bottom: 15px;
+}
+
+.project-tech {
+    color: #00f5ff;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.project-status {
+    display: inline-block;
+    padding: 5px 10px;
+    border: 1px solid #00f5ff;
+    border-radius: 5px;
+    color: #00f5ff;
+    font-size: 11px;
+}
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <nav class="navbar">
+        <div class="logo">¢¥ph€r.</div>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+          <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- HOMEPAGE -->
+
+    <div class="hero" id="home">
+
+        <div class="tag">
+            WEB DEVELOPER | DIGITAL CREATOR
+        </div>
+
+        <h1>
+            Building Digital<br>
+            <span>Experiences That Matter.</span>
+        </h1>
+
+        <p>
+            I build modern, responsive websites
+            for businesses and individuals,
+            turning ideas into digital experiences.
+        </p>
+
+        <a href="#projects" class="btn">
+            Explore My Work →
+        </a>
+
+        <!-- DEVELOPER TERMINAL -->
+
+        <div class="terminal">
+            &gt; Initializing CYPHER...<br>
+            &gt; Developer profile loaded<br>
+            &gt; Skills: HTML | CSS<br>
+            &gt; Status: Building the future_
+        </div>
+
+    </div>
+
+    <!-- ABOUT -->
+
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <div class="card">
+            <p>
+                I'm ¢¥ph€r, an aspiring web developer
+                passionate about creating modern,
+                functional and visually appealing websites.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- SKILLS -->
+
+    <section id="skills">
+
+        <h2>My Skills</h2>
+
+        <div class="card">
+            <div class="skills">
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">Responsive Design</div>
+                <div class="skill">Web Development</div>
+            </div>
+        </div>
+
+    </section>
+
+    
+<!-- PROJECTS -->
+
+<section id="projects">
+
+    <h2>Featured Projects</h2>
+
+    <p>
+        A collection of my development work
+        and ongoing projects.
+    </p>
+
+    <div class="project-card">
+
+        <div class="project-number">PROJECT 01</div>
+
+        <h3>¢¥ph€r Personal Portfolio</h3>
+
+        <p>
+            A futuristic, professional portfolio
+            designed to showcase my skills,
+            services and web development journey.
+        </p>
+
+        <div class="project-tech">
+            HTML | CSS | Responsive Design
+        </div>
+
+        <span class="project-status">
+            Personal Project
+        </span>
+
+    </div>
+
+    <div class="project-card">
+
+        <div class="project-number">PROJECT 02</div>
+
+        <h3>Business Website Concept</h3>
+
+        <p>
+            A planned website concept for
+            businesses looking to establish
+            their online presence.
+        </p>
+
+        <div class="project-tech">
+            HTML | CSS
+        </div>
+
+        <span class="project-status">
+            Coming Soon
+        </span>
+
+    </div>
+
+    <div class="project-card">
+
+        <div class="project-number">PROJECT 03</div>
+
+        <h3>More Projects</h3>
+
+        <p>
+            New ideas, creative experiments
+            and future web development projects.
+        </p>
+
+        <span class="project-status">
+            In Development
+        </span>
+
+    </div>
+
+    <a href="#contact" class="btn">
+        Start a Project →
+    </a>
+
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
+
+    <h2>What I Can Build</h2>
+
+    <p>
+        Digital solutions designed to help
+        businesses and individuals establish
+        their online presence.
+    </p>
+
+    <div class="card">
+        <h3>Business Websites</h3>
+        <p>
+            Professional websites that help
+            businesses showcase their services.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Personal Portfolios</h3>
+        <p>
+            Personal websites that showcase
+            skills, achievements and projects.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Landing Pages</h3>
+        <p>
+            Modern pages designed to introduce
+            products, services and ideas.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Responsive Web Design</h3>
+        <p>
+            Websites designed to work across
+            mobile phones, tablets and computers.
+        </p>
+    </div>
+
+    <a href="#contact" class="btn">
+        Discuss Your Project →
+    </a>
+
+</section>
+
+
+    <!-- CONTACT -->
+
+    <section id="contact">
+
+        <h2>Let's Work Together</h2>
+
+        <div class="card">
+
+            <p>
+                Have a project in mind?
+            </p>
+
+            <p>
+                Let's turn your idea into reality.
+            </p>
+
+            <a
+                href="https://wa.me/2349124948150"
+                target="_blank"
+                class="whatsapp">
+                Chat with me on WhatsApp
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+        © 2026 ¢¥ph€r. All rights reserved.
+        <br>
+        Designed and built by ¢¥ph€r.
+    </footer>
+
+</body>
+</html>
